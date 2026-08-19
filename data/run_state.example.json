@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "last_updated": null,
+  "handshake": {
+    "base_url": "https://app.joinhandshake.com",
+    "required_chrome_profile": "<PRIVATE_PROFILE_NAME>",
+    "resume_document_id": "<PRIVATE_DOCUMENT_ID>"
+  },
+  "candidate": {
+    "resume_local_path": "assets/<PRIVATE_RESUME_FILENAME>.pdf",
+    "general_cover_letter_path": "templates/<PRIVATE_COVER_LETTER_FILENAME>.docx"
+  },
+  "scope": {
+    "targets": {
+      "SWE": 50,
+      "AI_ML_SWE": 50
+    },
+    "targets_are_minimums": true,
+    "allowed_application_methods": [
+      "Handshake Quick apply",
+      "Handshake Apply"
+    ],
+    "allowed_material_sets": [
+      ["resume"],
+      ["resume", "cover_letter"]
+    ],
+    "skip_conditions": [
+      "external_application",
+      "transcript",
+      "captcha",
+      "unsupported_additional_material",
+      "complex_required_questions",
+      "confirmed_mandatory_ineligibility"
+    ]
+  },
+  "counts": {
+    "submitted_verified_total": 0,
+    "ready_for_review_total": 0
+  },
+  "submitted_job_ids": [],
+  "active_batch": null,
+  "required_confirmation": "Immediate explicit approval of the exact reviewed batch"
+}

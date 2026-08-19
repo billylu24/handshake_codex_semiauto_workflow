@@ -1,0 +1,63 @@
+# Private runtime configuration
+.env
+.env.*
+!.env.example
+/data/run_state.json
+/data/candidates.csv
+/data/*_private.*
+/data/submitted_batch_*.md
+!/data/submitted_batch_example.md
+
+# Personal application materials
+/assets/*
+!/assets/sample_resume.pdf
+/templates/*
+!/templates/general_cover_letter.docx
+!/templates/cover_letter_template.md
+
+# Generated or personal cover letters; retain only synthetic examples
+/cover_letters/*
+!/cover_letters/README.md
+!/cover_letters/README.pdf
+!/cover_letters/DEMO-0001_example_company_software_engineering_intern.md
+!/cover_letters/DEMO-0001_example_company_software_engineering_intern.pdf
+!/cover_letters/upload/
+/cover_letters/upload/*
+!/cover_letters/upload/example_company_software_engineering_intern.pdf
+
+# Credentials and authentication material
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*
+*secrets*
+*token*
+
+# Local tool and editor state
+/.codex/
+/.agents/
+/.claude/
+/.vscode/
+/.idea/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+node_modules/
+
+# Build and QA intermediates
+/tmp/
+/output/
+/qa/
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
